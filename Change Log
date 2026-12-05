@@ -1,3 +1,14 @@
-Change Log:
+##Change Log:
+
+##12/5
+* Created Change Log
 * Added VP level role
 * Added Franchise Rep
+* Created John Vince-Prisdone, VP of Franchise Development
+  * Role: Standard User (for now)
+* Created Frank Reproni, Franchise Rep
+  * Role: Standard User (for now)
+* Under Setup > Login Access Policies > Enabled: Administrators can login as any user
+  * Allows me to proxy in
+* Verified under Role Hierarchy that John V-P. and Frank R. appear under respective roles
+* SUCCESSFULLY CONNECTED CLAUDE TO SALESFORCE !!!
